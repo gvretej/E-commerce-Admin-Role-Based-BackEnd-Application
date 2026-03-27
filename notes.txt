@@ -1,0 +1,33 @@
+API END POINTS :
+----------------
+  1.http://localhost:5000/api/register
+     ->post HTTP METHODS
+     ->BODY      name:"sai"
+                 email:"sai@gmail.com
+                 phone:9874563210,
+                 gender:"male",
+                 address:"abc address",
+                 profilepic:"url",
+                 password:"admin@123",
+  2.http://localhost:5000/api/get-users
+  3.http://localhost:5000/api/login
+      ->post HTTP METHODS
+      ->BODY    
+                username:'sai@gmail.com'
+                password:'admin@123'
+
+
+                Product Model :
+                  1.ProductName
+                  2.cost
+                  3.description
+                  4.categories
+                  5.ratings
+                  6.ImageSrc
+
+
+      1. http://localhost:5000/api/add-Product            ->post HTTP METHOD
+      2. http://localhost:5000/api/get-allProducts        ->get HTTP METHOD
+      3. http://localhost:5000/api/getProduct/id          ->get HTTP METHOD
+      4. http://localhost:5000/api/delete-Product/id      ->get HTTP METHOD
+      5. http://localhost:5000/api/update-Product/id      ->get HTTP METHOD
